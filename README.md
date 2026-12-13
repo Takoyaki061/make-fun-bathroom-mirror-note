@@ -9,7 +9,7 @@ Entry for [The Funniest One-Line Note You'd Stick on a Bathroom Mirror](https://
 `main.py` writes one short, warm, funny bathroom-mirror note to
 `/output/entry.txt` (UTF-8, well under the 140-character gate):
 
-> Your hair has made a decision. I don't get it, but I support it.
+> Your hair has made a decision. I don't get it, but I love the person under it.
 
 Run it with:
 
